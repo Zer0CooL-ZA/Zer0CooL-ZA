@@ -24,7 +24,6 @@ An old Dell XPS 15 running Proxmox on ZFS, turned into a whole data centre:
 
 **🛠️ Other bits**
 
-- **[Fire TV Stick debloat](https://github.com/Zer0CooL-ZA/firetv-debloat):** ADB only, no root, fully reversible, with a cleaner launcher and DNS ad-blocking
 - **Kitchen revamp:** designed in 3D with Blender, down to the cabinet cut list and the build plan
 - **Games:** wrote a few browser games with a local Qwen model
 - **Windows fixes**, when Windows misbehaves and nobody else has worked out why

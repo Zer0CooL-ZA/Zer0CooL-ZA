@@ -32,5 +32,6 @@ An old Dell XPS 15 running Proxmox on ZFS, turned into a whole data centre:
 **Projects**
 
 - 🖼️ **[windows-spotlight-fix](https://github.com/Zer0CooL-ZA/windows-spotlight-fix)**: Spotlight's "Learn about this picture" kept switching me to the stock images. Turns out Spotlight sometimes only downloads 3 images instead of 4. This fixes it automatically.
+- 📺 **[firetv-debloat](https://github.com/Zer0CooL-ZA/firetv-debloat)**: Amazon's Fire TV home screen is mostly ads. This turns off the telemetry, ads and Amazon extras over ADB (no root, nothing uninstalled, all reversible), sets up the Projectivy launcher, and shows how to block ads with DNS. One command re-applies it after a Fire OS update.
 
 More of the above coming here as I tidy it up. If something helps you out, drop a ⭐. If it doesn't, open an issue and I'll take a look.

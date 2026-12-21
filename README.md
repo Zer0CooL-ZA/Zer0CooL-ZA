@@ -24,7 +24,13 @@ An old Dell XPS 15 running Proxmox on ZFS, turned into a whole data centre:
 
 **🎮 Gaming**
 
-500+ games on Steam, and a homelab gaming VM with GPU passthrough to play them on.
+500+ games on Steam, played on:
+
+- **CPU:** Intel Core i7-14700
+- **GPU:** NVIDIA GeForce RTX 5070 Ti
+- **RAM:** 32 GB DDR5
+- **Storage:** 3 TB of SSD (2 TB NVMe + 2 × 500 GB SATA)
+- **Screens:** AOC 34" ultrawide (3440×1440, 240 Hz) + AOC 27" 1440p
 
 **Projects**
 

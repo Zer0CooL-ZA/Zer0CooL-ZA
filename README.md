@@ -22,12 +22,6 @@ An old Dell XPS 15 running Proxmox on ZFS, turned into a whole data centre:
 - A Wi-Fi 7 travel router with AdGuard Home and WireGuard, so hotel Wi-Fi isn't a problem
 - NetBox to keep track of all of it
 
-**🛠️ Other bits**
-
-- **Kitchen revamp:** designed in 3D with Blender, down to the cabinet cut list and the build plan
-- **Games:** wrote a few browser games with a local Qwen model
-- **Windows fixes**, when Windows misbehaves and nobody else has worked out why
-
 **Projects**
 
 - 🖼️ **[windows-spotlight-fix](https://github.com/Zer0CooL-ZA/windows-spotlight-fix)**: Spotlight's "Learn about this picture" kept switching me to the stock images. Turns out Spotlight sometimes only downloads 3 images instead of 4. This fixes it automatically.

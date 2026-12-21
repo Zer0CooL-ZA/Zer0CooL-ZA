@@ -1,6 +1,6 @@
 ### Hey, I'm Zer0CooL-ZA 👋
 
-Systems engineer with 12+ years in IT. By day it's infrastructure and endpoints: Microsoft 365, Entra ID, Intune, Defender, Azure, VMware, Veeam and a lot of monitoring. By night I build way too much stuff at home. If it can be self-hosted, automated, debloated or fixed, I've probably had a go at it.
+Systems engineer with 12+ years in IT. At work it's infrastructure and endpoints: Microsoft 365, Entra ID, Intune, Defender, Azure, VMware, Veeam and a lot of monitoring. Outside work I build way too much stuff at home, and game when I'm not breaking something. If it can be self-hosted, automated, debloated or fixed, I've probably had a go at it.
 
 **🎓 Certs:** AZ-104 Azure Administrator · VMware VCP-DCV · AI-900 · AWS · Fortinet
 

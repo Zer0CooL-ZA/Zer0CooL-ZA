@@ -24,7 +24,7 @@ An old Dell XPS 15 running Proxmox on ZFS, turned into a whole data centre:
 
 **🎮 Gaming**
 
-500+ games on Steam, played on:
+On Steam since September 2003, two days after it launched. 23 years and 500+ games later, I play on:
 
 - **CPU:** Intel Core i7-14700
 - **GPU:** NVIDIA GeForce RTX 5070 Ti

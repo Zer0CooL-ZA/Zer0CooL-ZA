@@ -22,6 +22,10 @@ An old Dell XPS 15 running Proxmox on ZFS, turned into a whole data centre:
 - A Wi-Fi 7 travel router with AdGuard Home and WireGuard, so hotel Wi-Fi isn't a problem
 - NetBox to keep track of all of it
 
+**🎮 Gaming**
+
+500+ games on Steam, and a homelab gaming VM with GPU passthrough to play them on.
+
 **Projects**
 
 - 🖼️ **[windows-spotlight-fix](https://github.com/Zer0CooL-ZA/windows-spotlight-fix)**: Spotlight's "Learn about this picture" kept switching me to the stock images. Turns out Spotlight sometimes only downloads 3 images instead of 4. This fixes it automatically.
